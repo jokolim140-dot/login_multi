@@ -40,7 +40,7 @@ class _CounterPageState extends State<CounterPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Flutter and SetState'),
+        title: Text('alat hitung'),
         backgroundColor: Colors.blue,
       ),
       body: Center(
